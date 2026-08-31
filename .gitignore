@@ -1,0 +1,34 @@
+# .gitignore
+# Binaries
+bin/
+terraform-provider-*
+terraform-plugins/
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+.terraformrc
+.terraform.d/plugins
+schema.json
+dev.tfrc
+
+# rat check
+build/
+lib/
+
+# release artifacts
+dist/
+apache-polaris-terraform-*.tar.gz
+
+# intellij files
+.idea/
+.idea_modules/
+*.ipr
+*.iws
+*.iml
+
+.DS_Store
+.vscode
